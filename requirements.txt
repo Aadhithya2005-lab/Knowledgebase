@@ -1,0 +1,6 @@
+python-dotenv
+PyMuPDF
+beautifulsoup4
+requests
+sentence-transformers
+google-generativeai
